@@ -1,0 +1,116 @@
+body {
+    margin: 0;
+    font-family: 'Orbitron', sans-serif;
+    text-align: center;
+    background-color: #e6e6e6;
+}
+
+/* HERO */
+.hero {
+    padding: 120px 20px;
+    background: linear-gradient(135deg, #3a3a7a, #2b3a67);
+    color: white;
+}
+
+.hero h1 {
+    font-size: 50px;
+    color: #b56dff;
+}
+
+.tagline {
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.subtext {
+    margin: 15px auto;
+    max-width: 600px;
+    font-size: 14px;
+    color: #ddd;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    background: linear-gradient(45deg, #9d4edd, #c77dff);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 0 15px #b56dff;
+}
+
+/* ABOUT */
+.about {
+    padding: 70px 20px;
+    background: #e6e6e6;
+}
+
+.about h2 {
+    color: #9d4edd;
+}
+
+.about p {
+    max-width: 700px;
+    margin: 20px auto;
+    color: #333;
+}
+
+/* PRODUCTS */
+.products {
+    padding: 40px 20px;
+}
+
+.product-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #1f1f3a;
+    color: white;
+    padding: 20px;
+    border-radius: 20px;
+    width: 250px;
+    transition: 0.3s ease;
+    box-shadow: 0 0 15px rgba(157, 78, 221, 0.4);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px #b56dff;
+}
+
+/* ORDER */
+.order {
+    padding: 80px 20px;
+    background: #1f2a4a;
+    color: white;
+}
+
+/* INSTAGRAM */
+.instagram {
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #1f2a4a, #2b2b4f);
+    color: white;
+}
+
+/* FOOTER */
+footer {
+    background: #111;
+    color: white;
+    padding: 20px;
+}
